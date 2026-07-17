@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Issac Sir | 前港隊代表親授 ✕ 專業花式跳繩私人班</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#0B192C',
+                            darkBlue: '#1E3E62',
+                            teal: '#008DDA',
+                            lightBg: '#F5F7F8',
+                            accent: '#FF6B6B'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap');
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0B192C 0%, #1E3E62 100%);
+        }
+        .tab-active {
+            background-color: #008DDA !important;
+            color: #ffffff !important;
+            border-color: #008DDA !important;
+        }
+    </style>
+</head>
+<body class="bg-brand-lightBg text-slate-800 antialiased scroll-behavior-smooth">
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 w-full bg-brand-navy/95 backdrop-blur-md z-50 border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="flex items-center space-x-2">
+                <span class="text-white font-black text-xl tracking-wider">ISSAC SIR</span>
+                <span class="bg-brand-teal text-white text-xs px-2 py-0.5 rounded font-bold uppercase">一對一</span>
+            </a>
+            
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-brand-teal transition">關於教練</a>
+                <a href="#features" class="hover:text-brand-teal transition">教學特色</a>
+                <a href="#courses" class="hover:text-brand-teal transition">課程分類</a>
+                <a href="#pricing" class="hover:text-brand-teal transition">收費詳情</a>
+                <a href="#contact" class="hover:text-brand-teal transition">聯絡查詢</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-white hover:text-brand-teal focus:outline-none">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-navy border-t border-slate-800 px-4 py-4 space-y-3">
+            <a href="#about" class="block text-slate-300 hover:text-brand-teal py-2">關於教練</a>
+            <a href="#features" class="block text-slate-300 hover:text-brand-teal py-2">教學特色</a>
+            <a href="#courses" class="block text-slate-300 hover:text-brand-teal py-2">課程分類</a>
+            <a href="#pricing" class="block text-slate-300 hover:text-brand-teal py-2">收費詳情</a>
+            <a href="#contact" class="block bg-brand-teal text-white text-center py-2.5 rounded-md font-bold">立即諮詢</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-32 pb-20 md:pt-40 md:pb-32 text-white relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 relative z-10 flex flex-col md:flex-row items-center justify-between gap-12">
+            <!-- Slogan & Intro -->
+            <div class="md:w-3/5 space-y-6 text-center md:text-left">
+                <div class="inline-flex items-center space-x-2 bg-brand-teal/20 border border-brand-teal/40 px-3 py-1.5 rounded-full text-brand-teal text-xs font-semibold">
+                    <span class="flex h-2 w-2 relative">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-teal opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-teal"></span>
+                    </span>
+                    <span>前花式跳繩香港代表隊成員親授</span>
+                </div>
+                <h1 class="text-3xl md:text-5xl font-black leading-tight tracking-wide">
+                    將跳繩，<br class="hidden md:block">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-teal to-cyan-400">成為生活的一部份。</span>
+                </h1>
+                <p class="text-slate-300 text-base md:text-lg max-w-xl">
+                    結合中文大學體育運動科學系之學理基礎，由 2023-2025 連續三屆港隊代表 Issac Sir 主理。從幼兒啟蒙到青少年競技花式，以科學、系統且充滿樂趣的方式，帶你突破自我。
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-2">
+                    <a href="tel:+85212345678" class="bg-brand-teal hover:bg-brand-teal/90 text-white font-bold px-8 py-3.5 rounded-lg shadow-lg hover:shadow-brand-teal/20 transition flex items-center justify-center space-x-2">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>致電熱線查詢</span>
+                    </a>
+                    <a href="#pricing" class="border border-slate-600 hover:border-slate-400 text-white font-bold px-8 py-3.5 rounded-lg transition flex items-center justify-center space-x-2">
+                        <span>查看堂數及收費</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Quick Credibility / Feature Widget -->
+            <div class="md:w-2/5 w-full bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl p-6 md:p-8 text-left space-y-6 shadow-xl">
+                <h3 class="text-lg font-bold border-b border-white/10 pb-3 flex items-center gap-2">
+                    <i class="fa-solid fa-shield-halved text-brand-teal"></i> 專業教練資歷
+                </h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="text-brand-teal text-lg"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <div>
+                            <p class="font-bold text-sm text-white">香港中文大學畢業</p>
+                            <p class="text-xs text-slate-300">體育運動科學系系畢業・具運動科學理論支持</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-brand-teal text-lg"><i class="fa-solid fa-award"></i></span>
+                        <div>
+                            <p class="font-bold text-sm text-white">現役香港代表隊成員</p>
+                            <p class="text-xs text-slate-300">2023、2024、2025 連續三屆代表香港出賽</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-brand-teal text-lg"><i class="fa-solid fa-id-card"></i></span>
+                        <div>
+                            <p class="font-bold text-sm text-white">註冊初級花式跳繩教練</p>
+                            <p class="text-xs text-slate-300">具備合資格安全認證・嚴格遵從安全教學守則</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-brand-teal text-lg"><i class="fa-solid fa-school"></i></span>
+                        <div>
+                            <p class="font-bold text-sm text-white">豐富全港學校教學經驗</p>
+                            <p class="text-xs text-slate-300">具備幼稚園、小學、中學之體育與跳繩教學背景</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- Decorative subtle wave -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+            <svg class="relative block w-full h-[30px]" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,42.4V0Z" fill="#F5F7F8"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-brand-lightBg">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <!-- Visual / Left Graphic -->
+                <div class="md:w-1/2 w-full flex justify-center">
+                    <div class="relative p-6 bg-white rounded-2xl shadow-md max-w-sm w-full border border-slate-100">
+                        <div class="aspect-square bg-slate-900 rounded-xl flex flex-col justify-center items-center text-white p-6 relative overflow-hidden">
+                            <i class="fa-solid fa-person-skipping text-7xl text-brand-teal mb-4 animate-bounce"></i>
+                            <span class="text-lg font-bold tracking-widest text-center">ISSAC SIR</span>
+                            <span class="text-xs text-slate-400 mt-1">JUMP ROPE ACADEMY</span>
+                            <!-- Background accent circles -->
+                            <div class="absolute -bottom-10 -right-10 w-32 h-32 bg-brand-teal/10 rounded-full"></div>
+                        </div>
+                        <div class="absolute -top-4 -right-4 bg-white px-4 py-2 rounded-lg shadow-md border border-slate-50 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-green-500"></i>
+                            <span class="text-xs font-bold text-slate-700">100% 專業教學認證</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Text -->
+                <div class="md:w-1/2 space-y-6">
+                    <h2 class="text-2xl md:text-3xl font-black text-brand-navy flex items-center gap-2">
+                        <span class="w-1.5 h-7 bg-brand-teal rounded-full inline-block"></span>
+                        關於 Issac Sir
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed text-sm md:text-base">
+                        我深信「跳繩唔單止係一項運動，更係一種強健體魄、磨練意志嘅生活方式。」
+                    </p>
+                    <p class="text-slate-600 leading-relaxed text-sm md:text-base">
+                        作為中文大學體育運動科學系畢業生與現役港隊代表，我將最新嘅運動科學 knowledge 融入傳統花式跳繩教學中。不論是手腳協調訓練、核心力量開發、還是科學落地姿勢防受傷教學，我都會以細心、耐性與因材施教的方法引導學員前行。
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 pt-2">
+                        <div class="p-4 bg-white rounded-xl shadow-sm border border-slate-100">
+                            <h4 class="text-brand-teal font-black text-xl">3+ 屆</h4>
+                            <p class="text-xs text-slate-500 font-medium">連續入選香港代表隊</p>
+                        </div>
+                        <div class="p-4 bg-white rounded-xl shadow-sm border border-slate-100">
+                            <h4 class="text-brand-teal font-black text-xl">幼稚園-中學</h4>
+                            <p class="text-xs text-slate-500 font-medium">跨年齡層豐富教學經驗</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Features Section -->
+    <section id="features" class="py-16 bg-white border-y border-slate-100">
+        <div class="max-w-6xl mx-auto px-4 text-center space-y-12">
+            <div class="space-y-3">
+                <h2 class="text-2xl md:text-3xl font-black text-brand-navy">為什麼選擇我們的私人班？</h2>
+                <p class="text-slate-500 text-sm max-w-xl mx-auto">以科學化運動訓練、安全第一、因材施教，為每一位學員度身設計專屬課程。</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                <!-- Feature 1 -->
+                <div class="p-6 bg-brand-lightBg rounded-xl space-y-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-brand-teal/10 rounded-lg flex items-center justify-center text-brand-teal text-xl">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-brand-navy">科學化安全訓練</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        從起跳方法、著地緩衝到心肺負荷調控，融入運動科學學理。全方位保護膝蓋及關節，預防運動創傷。
+                    </p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="p-6 bg-brand-lightBg rounded-xl space-y-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-brand-teal/10 rounded-lg flex items-center justify-center text-brand-teal text-xl">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-brand-navy">量身訂造個人進度</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        拒絕機械式填鴨訓練。針對學員的協調性、爆發力、音樂感等客觀條件，量身定制個人教學路徑。
+                    </p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="p-6 bg-brand-lightBg rounded-xl space-y-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-brand-teal/10 rounded-lg flex items-center justify-center text-brand-teal text-xl">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-brand-navy">極高彈性上課安排</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        上課地點覆蓋全港，可配合會所、社區康體設施或指定場地，時間彈性靈活，隨時預約。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Categories Section -->
+    <section id="courses" class="py-20 bg-brand-lightBg">
+        <div class="max-w-6xl mx-auto px-4 space-y-12">
+            <div class="text-center space-y-3">
+                <h2 class="text-2xl md:text-3xl font-black text-brand-navy">三大核心一對一私人課程</h2>
+                <p class="text-slate-500 text-sm max-w-xl mx-auto">針對不同年齡層及目標需求，設計最具成效的教學內容</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Course 1 -->
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between border border-slate-100">
+                    <div class="p-6 md:p-8 space-y-6">
+                        <div class="flex justify-between items-start">
+                            <span class="bg-blue-100 text-blue-600 text-xs px-2.5 py-1 rounded-full font-bold">兒童啟蒙班</span>
+                            <span class="text-xs text-slate-400">適合 3-9 歲</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-brand-navy">大肌肉與手腳協調啟蒙</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            針對幼兒大肌肉、前庭平衡及手眼協調發展，以趣味運動遊戲配合，引導幼兒輕鬆掌握節奏，快樂跳出第一步。
+                        </p>
+                        <ul class="space-y-3 text-xs text-slate-500">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-teal"></i> 趣味擺繩與安全起步</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-teal"></i> 身體空間感與拍子感訓練</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-teal"></i> 幼稚園及初小學員首選</li>
+                        </ul>
+                    </div>
+                    <div class="p-6 md:p-8 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-500 font-medium">1 對 1 / 自組小組</span>
+                        <a href="#pricing" class="text-brand-teal font-bold text-sm hover:underline flex items-center gap-1">
+                            <span>查看收費</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between border-2 border-brand-teal relative">
+                   <!-- <div class="absolute top-0 right-6 transform -translate-y-1/2 bg-brand-teal text-white text-xs px-3 py-1 rounded-full font-bold shadow-md">
+                        家長熱門推薦
+                    </div> --> 
+                    <div class="p-6 md:p-8 space-y-6">
+                        <div class="flex justify-between items-start">
+                            <span class="bg-brand-teal/10 text-brand-teal text-xs px-2.5 py-1 rounded-full font-bold">青少年競技花式</span>
+                            <span class="text-xs text-slate-400">適合 10-18 歲</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-brand-navy">港隊級花式技巧解鎖</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            指導中高難度花式跳法（交叉跳、多重跳、速度跳及基本空翻），協助考取跳繩等級證書，全方位建立強大自信心。
+                        </p>
+                        <ul class="space-y-3 text-xs text-slate-500">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-teal"></i> 配合等級評估系統化教學</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-teal"></i> 解鎖多重跳躍及個人花式</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-teal"></i> 高強度專注力與抗逆力提升</li>
+                        </ul>
+                    </div>
+                    <div class="p-6 md:p-8 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-500 font-medium">1 對 1 / 系統培訓</span>
+                        <a href="#pricing" class="text-brand-teal font-bold text-sm hover:underline flex items-center gap-1">
+                            <span>查看收費</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between border border-slate-100">
+                    <div class="p-6 md:p-8 space-y-6">
+                        <div class="flex justify-between items-start">
+                            <span class="bg-amber-100 text-amber-700 text-xs px-2.5 py-1 rounded-full font-bold">成人減脂核心</span>
+                            <span class="text-xs text-slate-400">適合 18 歲以上</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-brand-navy">高效爆發式心肺消脂</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            利用跳繩之極高熱量消耗特性，融入HIIT高強度間歇式訓練。適合日常無暇運動、欲快速減脂與鍛鍊核心肌群之成人。
+                        </p>
+                        <ul class="space-y-3 text-xs text-slate-500">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-teal"></i> 科學控制強度，高效消脂</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-teal"></i> 關節無痛與正確發力教學</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-teal"></i> 彈性安排上課時間及地點</li>
+                        </ul>
+                    </div>
+                    <div class="p-6 md:p-8 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xs text-slate-500 font-medium">1 對 1 / 自訂強度</span>
+                        <a href="#pricing" class="text-brand-teal font-bold text-sm hover:underline flex items-center gap-1">
+                            <span>查看收費</span> <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section (收費詳情) -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 space-y-12">
+            <div class="text-center space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-teal bg-brand-teal/10 px-3 py-1 rounded-full">詳盡收費及套票</span>
+                <h2 class="text-2xl md:text-3xl font-black text-brand-navy">1對1 及 1對2 課程收費</h2>
+                <p class="text-slate-500 text-sm max-w-xl mx-auto">港隊教練貼身指導。以下收費按「地區」劃分，提供彈性的單堂及超值常規套票方案。</p>
+            </div>
+
+            <!-- Region Tabs Switcher -->
+            <div class="flex flex-wrap justify-center gap-3 md:gap-4 max-w-3xl mx-auto">
+                <button onclick="switchRegion('nt-west', this)" class="region-tab px-5 py-3 rounded-xl border border-slate-200 text-sm md:text-base font-bold text-slate-600 hover:border-brand-teal hover:text-brand-teal bg-white transition shadow-sm flex items-center gap-2 tab-active">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <span>屯門、元朗、天水圍</span>
+                </button>
+                <button onclick="switchRegion('nt-east-kln', this)" class="region-tab px-5 py-3 rounded-xl border border-slate-200 text-sm md:text-base font-bold text-slate-600 hover:border-brand-teal hover:text-brand-teal bg-white transition shadow-sm flex items-center gap-2">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <span>荃灣、沙田、九龍區</span>
+                </button>
+                <button onclick="switchRegion('hk-island-others', this)" class="region-tab px-5 py-3 rounded-xl border border-slate-200 text-sm md:text-base font-bold text-slate-600 hover:border-brand-teal hover:text-brand-teal bg-white transition shadow-sm flex items-center gap-2">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <span>港島、西貢、離島區</span>
+                </button>
+            </div>
+
+            <!-- Region 1 Content: Tuen Mun, Yuen Long, Tin Shui Wai -->
+            <div id="nt-west" class="region-content grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- 1 to 1 -->
+                <div class="bg-brand-lightBg rounded-2xl p-6 md:p-8 border border-slate-100 space-y-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center border-b border-slate-200 pb-4">
+                            <h3 class="text-xl font-extrabold text-brand-navy flex items-center gap-2">
+                                <i class="fa-solid fa-user text-brand-teal"></i> 1對1 專屬指導班
+                            </h3>
+                            <span class="bg-slate-200 text-slate-700 text-xs px-2.5 py-1 rounded-md font-bold">每堂 60分鐘</span>
+                        </div>
+                        <div class="mt-6 space-y-4">
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
+                                <span class="text-slate-600 font-medium">✨ 體驗試堂</span>
+                                <span class="font-extrabold text-brand-navy text-lg">$180 / 堂</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
+                                <span class="text-slate-600 font-medium">單堂收費</span>
+                                <span class="font-extrabold text-brand-navy text-lg">$420 / 堂</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200 bg-brand-teal/5 px-2 rounded">
+                                <span class="text-brand-teal font-bold">🔥 4堂 常規套票</span>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-brand-teal text-xl">$1480</span>
+                                    <p class="text-[10px] text-slate-500 font-medium">低至 $370 / 堂 🤩</p>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200 bg-amber-500/5 px-2 rounded">
+                                <span class="text-amber-600 font-bold">👑 8堂 皇牌套票</span>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-amber-600 text-xl">$2880</span>
+                                    <p class="text-[10px] text-slate-500 font-medium">低至 $360 / 堂 😳</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-4 border-t border-slate-200">
+                        <div class="text-xs text-slate-500 space-y-1">
+                            <p class="text-brand-accent font-semibold"><i class="fa-solid fa-triangle-exclamation"></i> 4堂套票須於30日內使用完畢</p>
+                            <p class="text-brand-accent font-semibold"><i class="fa-solid fa-triangle-exclamation"></i> 8堂套票須於60日內使用完畢</p>
+                        </div>
+                        <div class="bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs p-3 rounded-lg flex items-start gap-2">
+                            <span class="text-lg">🎁</span>
+                            <p class="font-bold leading-relaxed">成功購買 4 堂或 8 堂套票，首堂即免費贈送價值 $100 的專業拍子繩一條！</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 1 to 2 -->
+                <div class="bg-brand-lightBg rounded-2xl p-6 md:p-8 border border-slate-100 space-y-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center border-b border-slate-200 pb-4">
+                            <h3 class="text-xl font-extrabold text-brand-navy flex items-center gap-2">
+                                <i class="fa-solid fa-users text-brand-teal"></i> 1對2 自組雙人班
+                            </h3>
+                            <span class="bg-slate-200 text-slate-700 text-xs px-2.5 py-1 rounded-md font-bold">每堂 75分鐘</span>
+                        </div>
+                        <div class="mt-6 space-y-4">
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
+                                <span class="text-slate-600 font-medium">✨ 體驗試堂</span>
+                                <span class="font-extrabold text-brand-navy text-lg">$360 / 2人</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
+                                <span class="text-slate-600 font-medium">單堂收費</span>
+                                <span class="font-extrabold text-brand-navy text-lg">$750 / 2人</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200 bg-brand-teal/5 px-2 rounded">
+                                <span class="text-brand-teal font-bold">🔥 4堂 常規套票</span>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-brand-teal text-xl">$2680</span>
+                                    <p class="text-[10px] text-slate-500 font-medium">低至 $670 / 堂 🤩</p>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200 bg-amber-500/5 px-2 rounded">
+                                <span class="text-amber-600 font-bold">👑 8堂 皇牌套票</span>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-amber-600 text-xl">$4980</span>
+                                    <p class="text-[10px] text-slate-500 font-medium">低至 $622 / 堂 😳</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-4 border-t border-slate-200">
+                        <div class="text-xs text-slate-500 space-y-1">
+                            <p class="text-brand-accent font-semibold"><i class="fa-solid fa-triangle-exclamation"></i> 4堂套票須於30日內使用完畢</p>
+                            <p class="text-brand-accent font-semibold"><i class="fa-solid fa-triangle-exclamation"></i> 8堂套票須於60日內使用完畢</p>
+                        </div>
+                        <div class="bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs p-3 rounded-lg flex items-start gap-2">
+                            <span class="text-lg">🎁</span>
+                            <p class="font-bold leading-relaxed">成功購買 4 堂或 8 堂套票，首堂即免費贈送價值 $100 的專業拍子繩一條！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Region 2 Content: Tsuen Wan, Sha Tin, Kowloon -->
+            <div id="nt-east-kln" class="region-content hidden grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- 1 to 1 -->
+                <div class="bg-brand-lightBg rounded-2xl p-6 md:p-8 border border-slate-100 space-y-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center border-b border-slate-200 pb-4">
+                            <h3 class="text-xl font-extrabold text-brand-navy flex items-center gap-2">
+                                <i class="fa-solid fa-user text-brand-teal"></i> 1對1 專屬指導班
+                            </h3>
+                            <span class="bg-slate-200 text-slate-700 text-xs px-2.5 py-1 rounded-md font-bold">每堂 60分鐘</span>
+                        </div>
+                        <div class="mt-6 space-y-4">
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
+                                <span class="text-slate-600 font-medium">✨ 體驗試堂</span>
+                                <span class="font-extrabold text-brand-navy text-lg">$200 / 堂</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
+                                <span class="text-slate-600 font-medium">單堂收費</span>
+                                <span class="font-extrabold text-brand-navy text-lg">$440 / 堂</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200 bg-brand-teal/5 px-2 rounded">
+                                <span class="text-brand-teal font-bold">🔥 4堂 常規套票</span>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-brand-teal text-xl">$1580</span>
+                                    <p class="text-[10px] text-slate-500 font-medium">低至 $395 / 堂 🤩</p>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200 bg-amber-500/5 px-2 rounded">
+                                <span class="text-amber-600 font-bold">👑 8堂 皇牌套票</span>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-amber-600 text-xl">$2980</span>
+                                    <p class="text-[10px] text-slate-500 font-medium">低至 $372 / 堂 😳</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-4 border-t border-slate-200">
+                        <div class="text-xs text-slate-500 space-y-1">
+                            <p class="text-brand-accent font-semibold"><i class="fa-solid fa-triangle-exclamation"></i> 4堂套票須於30日內使用完畢</p>
+                            <p class="text-brand-accent font-semibold"><i class="fa-solid fa-triangle-exclamation"></i> 8堂套票須於60日內使用完畢</p>
+                        </div>
+                        <div class="bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs p-3 rounded-lg flex items-start gap-2">
+                            <span class="text-lg">🎁</span>
+                            <p class="font-bold leading-relaxed">成功購買 4 堂或 8 堂套票，首堂即免費贈送價值 $100 的專業拍子繩一條！</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 1 to 2 -->
+                <div class="bg-brand-lightBg rounded-2xl p-6 md:p-8 border border-slate-100 space-y-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center border-b border-slate-200 pb-4">
+                            <h3 class="text-xl font-extrabold text-brand-navy flex items-center gap-2">
+                                <i class="fa-solid fa-users text-brand-teal"></i> 1對2 自組雙人班
+                            </h3>
+                            <span class="bg-amber-500 text-white text-xs px-2.5 py-1 rounded-md font-bold">每堂 75分鐘</span>
+                        </div>
+                        <div class="mt-6 space-y-4">
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
+                                <span class="text-slate-600 font-medium">✨ 體驗試堂</span>
+                                <span class="font-extrabold text-brand-navy text-lg">$400 / 2人</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
+                                <span class="text-slate-600 font-medium">單堂收費</span>
+                                <span class="font-extrabold text-brand-navy text-lg">$790 / 2人</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200 bg-brand-teal/5 px-2 rounded">
+                                <span class="text-brand-teal font-bold">🔥 4堂 常規套票</span>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-brand-teal text-xl">$2880</span>
+                                    <p class="text-[10px] text-slate-500 font-medium">低至 $720 / 堂 🤩</p>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200 bg-amber-500/5 px-2 rounded">
+                                <span class="text-amber-600 font-bold">👑 8堂 皇牌套票</span>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-amber-600 text-xl">$5180</span>
+                                    <p class="text-[10px] text-slate-500 font-medium">低至 $647 / 堂 😳</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-4 border-t border-slate-200">
+                        <div class="text-xs text-slate-500 space-y-1">
+                            <p class="text-brand-accent font-semibold"><i class="fa-solid fa-triangle-exclamation"></i> 4堂套票須於30日內使用完畢</p>
+                            <p class="text-brand-accent font-semibold"><i class="fa-solid fa-triangle-exclamation"></i> 8堂套票須於60日內使用完畢</p>
+                        </div>
+                        <div class="bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs p-3 rounded-lg flex items-start gap-2">
+                            <span class="text-lg">🎁</span>
+                            <p class="font-bold leading-relaxed">成功購買 4 堂或 8 堂套票，首堂即免費贈送價值 $100 的專業拍子繩一條！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Region 3 Content: Hong Kong Island, Sai Kung, Outlying Islands -->
+            <div id="hk-island-others" class="region-content hidden grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- 1 to 1 -->
+                <div class="bg-brand-lightBg rounded-2xl p-6 md:p-8 border border-slate-100 space-y-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center border-b border-slate-200 pb-4">
+                            <h3 class="text-xl font-extrabold text-brand-navy flex items-center gap-2">
+                                <i class="fa-solid fa-user text-brand-teal"></i> 1對1 專屬指導班
+                            </h3>
+                            <span class="bg-slate-200 text-slate-700 text-xs px-2.5 py-1 rounded-md font-bold">每堂 60分鐘</span>
+                        </div>
+                        <div class="mt-6 space-y-4">
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
+                                <span class="text-slate-600 font-medium">✨ 體驗試堂</span>
+                                <span class="font-extrabold text-brand-navy text-lg">$220 / 堂</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
+                                <span class="text-slate-600 font-medium">單堂收費</span>
+                                <span class="font-extrabold text-brand-navy text-lg">$460 / 堂</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200 bg-brand-teal/5 px-2 rounded">
+                                <span class="text-brand-teal font-bold">🔥 4堂 常規套票</span>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-brand-teal text-xl">$1680</span>
+                                    <p class="text-[10px] text-slate-500 font-medium">低至 $420 / 堂 🤩</p>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200 bg-amber-500/5 px-2 rounded">
+                                <span class="text-amber-600 font-bold">👑 8堂 皇牌套票</span>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-amber-600 text-xl">$3080</span>
+                                    <p class="text-[10px] text-slate-500 font-medium">低至 $385 / 堂 😳</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-4 border-t border-slate-200">
+                        <div class="text-xs text-slate-500 space-y-1">
+                            <p class="text-brand-accent font-semibold"><i class="fa-solid fa-triangle-exclamation"></i> 4堂套票須於30日內使用完畢</p>
+                            <p class="text-brand-accent font-semibold"><i class="fa-solid fa-triangle-exclamation"></i> 8堂套票須於60日內使用完畢</p>
+                        </div>
+                        <div class="bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs p-3 rounded-lg flex items-start gap-2">
+                            <span class="text-lg">🎁</span>
+                            <p class="font-bold leading-relaxed">成功購買 4 堂或 8 堂套票，首堂即免費贈送價值 $100 的專業拍子繩一條！</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 1 to 2 -->
+                <div class="bg-brand-lightBg rounded-2xl p-6 md:p-8 border border-slate-100 space-y-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center border-b border-slate-200 pb-4">
+                            <h3 class="text-xl font-extrabold text-brand-navy flex items-center gap-2">
+                                <i class="fa-solid fa-users text-brand-teal"></i> 1對2 自組雙人班
+                            </h3>
+                            <span class="bg-slate-200 text-slate-700 text-xs px-2.5 py-1 rounded-md font-bold">每堂 75分鐘</span>
+                        </div>
+                        <div class="mt-6 space-y-4">
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
+                                <span class="text-slate-600 font-medium">✨ 體驗試堂</span>
+                                <span class="font-extrabold text-brand-navy text-lg">$440 / 2人</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
+                                <span class="text-slate-600 font-medium">單堂收費</span>
+                                <span class="font-extrabold text-brand-navy text-lg">$810 / 2人</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200 bg-brand-teal/5 px-2 rounded">
+                                <span class="text-brand-teal font-bold">🔥 4堂 常規套票</span>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-brand-teal text-xl">$2980</span>
+                                    <p class="text-[10px] text-slate-500 font-medium">低至 $745 / 堂 🤩</p>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-dashed border-slate-200 bg-amber-500/5 px-2 rounded">
+                                <span class="text-amber-600 font-bold">👑 8堂 皇牌套票</span>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-amber-600 text-xl">$5580</span>
+                                    <p class="text-[10px] text-slate-500 font-medium">低至 $697 / 堂 😳</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-4 border-t border-slate-200">
+                        <div class="text-xs text-slate-500 space-y-1">
+                            <p class="text-brand-accent font-semibold"><i class="fa-solid fa-triangle-exclamation"></i> 4堂套票須於30日內使用完畢</p>
+                            <p class="text-brand-accent font-semibold"><i class="fa-solid fa-triangle-exclamation"></i> 8堂套票須於60日內使用完畢</p>
+                        </div>
+                        <div class="bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs p-3 rounded-lg flex items-start gap-2">
+                            <span class="text-lg">🎁</span>
+                            <p class="font-bold leading-relaxed">成功購買 4 堂或 8 堂套票，首堂即免費贈送價值 $100 的專業拍子繩一條！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Call to Action Section (Inquiry) -->
+    <section id="contact" class="py-20 hero-gradient text-white relative">
+        <div class="max-w-4xl mx-auto px-4 text-center space-y-8 relative z-10">
+            <h2 class="text-3xl md:text-4xl font-black">準備好開始第一堂跳繩課了嗎？</h2>
+            <p class="text-slate-300 max-w-xl mx-auto text-sm md:text-base">
+                請直接來電或傳送訊息，我會為您/您的小朋友詳細評估、推薦適合的課程與時間，並為您詳細解答。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 pt-4">
+                <!-- Phone CTA -->
+                <a href="tel:+85212345678" class="w-full sm:w-auto bg-brand-teal hover:bg-brand-teal/90 text-white font-black px-8 py-4 rounded-xl shadow-lg transition flex items-center justify-center space-x-3 text-lg">
+                    <i class="fa-solid fa-phone-flip animate-pulse"></i>
+                    <span>+852 9617 7995</span>
+                </a>
+                <!-- Optional WhatsApp Placeholder -->
+                <a href="https://wa.me/85296177995" target="_blank" class="w-full sm:w-auto bg-green-500 hover:bg-green-600 text-white font-black px-8 py-4 rounded-xl shadow-lg transition flex items-center justify-center space-x-3 text-lg">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>WhatsApp 直接查詢</span>
+                </a>
+            </div>
+            <div class="pt-6">
+                <p class="text-xs text-slate-400">
+                    * 備註：電話可能於上課期間未能及時接聽，歡迎隨時留言/傳送訊息，我會盡快回覆。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navy border-t border-slate-800 py-10 text-slate-500 text-center text-xs">
+        <div class="max-w-6xl mx-auto px-4 space-y-4">
+            <p class="font-bold text-slate-300 text-sm">ISSAC SIR | 專業花式跳繩私人教學</p>
+            <p>© 2026 ISSAC SIR JUMP ROPE. All Rights Reserved. </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript code -->
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Auto close mobile menu when clicking any link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Region Switcher Logic
+        function switchRegion(regionId, element) {
+            // Hide all region contents
+            const contents = document.querySelectorAll('.region-content');
+            contents.forEach(content => {
+                content.classList.add('hidden');
+            });
+
+            // Show target region content
+            const activeContent = document.getElementById(regionId);
+            if (activeContent) {
+                activeContent.classList.remove('hidden');
+            }
+
+            // Remove active classes from all tabs
+            const tabs = document.querySelectorAll('.region-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('tab-active');
+            });
+
+            // Add active class to clicked tab
+            element.classList.add('tab-active');
+        }
+    </script>
+</body>
+</html>
